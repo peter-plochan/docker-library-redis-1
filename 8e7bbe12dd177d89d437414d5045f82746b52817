@@ -1,0 +1,21 @@
+alpine/Dockerfile
+  s_acbf9b3c7cf387::t_d5a756ec744dca 1
+alpine/Dockerfile.j2
+  s_acbf9b3c7cf387::t_614523a9e26f53 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8e7bbe12dd177d89d437414d5045f82746b52817",
+  "prompts": {},
+  "sessions": {
+    "s_acbf9b3c7cf387": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "959d63b3-9403-443a-ae3a-07b05416d33a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Peter Plochan <peter.plochan@gooddata.com>"
+    }
+  }
+}
