@@ -1,12 +1,12 @@
-alpine/Dockerfile
-  s_acbf9b3c7cf387::t_d5a756ec744dca 1
 alpine/Dockerfile.j2
   s_acbf9b3c7cf387::t_614523a9e26f53 1
+alpine/Dockerfile
+  s_acbf9b3c7cf387::t_d5a756ec744dca 1
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.8",
-  "base_commit_sha": "8e7bbe12dd177d89d437414d5045f82746b52817",
+  "base_commit_sha": "47f15e165692b4c31023a2ce7035795f63abc5c4",
   "prompts": {},
   "sessions": {
     "s_acbf9b3c7cf387": {
